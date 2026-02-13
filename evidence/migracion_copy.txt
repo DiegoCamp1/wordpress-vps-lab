@@ -1,0 +1,7 @@
+total 26452
+drwxr-xr-x  5 root     root         4096 feb 13 14:41 .
+drwxr-xr-x 14 root     root         4096 feb 12 15:10 ..
+drwxr-xr-x  2 root     root         4096 feb 12 15:10 html
+-rw-r--r--  1 root     root     27062929 feb  3 17:33 latest.tar.gz
+drwxr-xr-x  5 www-data www-data     4096 feb 12 23:32 wordpress
+drwxr-xr-x  5 www-data www-data     4096 feb 13 14:41 wordpress_migrado

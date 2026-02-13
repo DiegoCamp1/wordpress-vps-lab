@@ -1,0 +1,15 @@
+System setup:
+apt install nginx mariadb-server php-fpm
+
+Security:
+ufw enable
+fail2ban setup
+
+Nginx optimization:
+gzip enabled
+security headers
+
+WordPress migration:
+mysqldump backup
+database restore
+virtual host configuration

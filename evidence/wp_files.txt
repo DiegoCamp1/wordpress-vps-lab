@@ -1,0 +1,23 @@
+total 248
+drwxr-xr-x  5 www-data www-data  4096 feb 12 17:25 .
+drwxr-xr-x  4 root     root      4096 feb 12 16:07 ..
+-rwxr-xr-x  1 www-data www-data   405 feb  6  2020 index.php
+-rwxr-xr-x  1 www-data www-data 19903 mar  6  2025 license.txt
+-rwxr-xr-x  1 www-data www-data  7425 jul  8  2025 readme.html
+-rwxr-xr-x  1 www-data www-data  7349 oct  8 03:02 wp-activate.php
+drwxr-xr-x  9 www-data www-data  4096 feb  3 17:29 wp-admin
+-rwxr-xr-x  1 www-data www-data   351 feb  6  2020 wp-blog-header.php
+-rwxr-xr-x  1 www-data www-data  2323 jun 14  2023 wp-comments-post.php
+-rw-rw-rw-  1 www-data www-data  3624 feb 12 17:25 wp-config.php
+-rwxr-xr-x  1 www-data www-data  3339 ago 12  2025 wp-config-sample.php
+drwxr-xr-x  7 www-data www-data  4096 feb 12 17:27 wp-content
+-rwxr-xr-x  1 www-data www-data  5617 ago  2  2024 wp-cron.php
+drwxr-xr-x 31 www-data www-data 16384 feb  3 17:29 wp-includes
+-rwxr-xr-x  1 www-data www-data  2493 abr 30  2025 wp-links-opml.php
+-rwxr-xr-x  1 www-data www-data  3937 mar 11  2024 wp-load.php
+-rwxr-xr-x  1 www-data www-data 51437 oct 29 10:37 wp-login.php
+-rwxr-xr-x  1 www-data www-data  8727 abr  2  2025 wp-mail.php
+-rwxr-xr-x  1 www-data www-data 31055 nov  7 12:42 wp-settings.php
+-rwxr-xr-x  1 www-data www-data 34516 mar 10  2025 wp-signup.php
+-rwxr-xr-x  1 www-data www-data  5214 ago 19 12:30 wp-trackback.php
+-rwxr-xr-x  1 www-data www-data  3205 nov  8  2024 xmlrpc.php

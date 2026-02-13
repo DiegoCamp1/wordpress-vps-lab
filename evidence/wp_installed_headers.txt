@@ -1,0 +1,7 @@
+HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Thu, 12 Feb 2026 17:34:39 GMT
+Content-Type: text/html; charset=UTF-8
+Connection: keep-alive
+Link: <http://192.168.58.134/wp-json/>; rel="https://api.w.org/"
+

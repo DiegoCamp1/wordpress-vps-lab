@@ -1,0 +1,15 @@
+Internet
+   ↓
+Nginx (Port 80 / 8080)
+   ↓
+PHP-FPM 8.3
+   ↓
+WordPress
+   ↓
+MariaDB
+
+Security:
+- UFW
+- Fail2ban
+- XMLRPC Block
+- Secure Headers
